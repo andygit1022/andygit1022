@@ -11,14 +11,14 @@
 
 
 ## :mortar_board: Education  
-### [단국대학교](https://www.dankook.ac.kr/) 모바일시스템공학과 (2020.03 - 2025)
+### [단국대학교](https://www.dankook.ac.kr/) 모바일시스템공학과 (2020.03 - 2026.02)
+### [성균관대학교](https://www.skku.edu/skku/index.do) 소프트웨어학과 (2026.03 - )
 
 <br/>
 
 ## :clipboard: Experience  
 ### [CILAB (Communication & Intelligence Lab)](https://sites.google.com/view/cilab-dku) 학부연구생 (2024.09 - 2025.03)  
 ### [AI 멘탈헬스케어 플랫폼 연구과제] 단국대학교·보건복지부 지원 (2024.09 - 2024.11)  
-### [LLM 기반 AD(Alzheimer's disease) 예측 연구과제] 단국대학교병원 지원 (2024.10 - 2025.03)  
 ### [[2025 SW중심대학 디지털 경진대회 SW부문] KITTY : Keep It Talk-safe To Youth (2025.07 - 2025.09)](https://dacon.io/competitions/official/236474/codeshare/12593)
 ### [[2025 Open Source Software Contest] 사냥단(4-Nyang-DAN)팀 (2025.07 - 2025.11)](https://github.com/4-nyang-dan)
 
@@ -29,17 +29,7 @@
 
 ### [SW중심대학 디지털 경진대회 SW부문 수상](https://dacon.io/competitions/official/236474/overview/description) (2025.07)  
 
-<br/>
 
-## 🧠 Research / Conference  
-### [AAIC 2025 (Alzheimer’s Association International Conference)](https://aaic.alz.org/)  
-- 논문: **"Dementia Prediction Using Hierarchical Attention and Evaluation of Context Quality"**
-
-
-### [한국컴퓨터종합학술대회 (KCC) 2025](https://github.com/EYEPATH-EMBEDDED)  
-- 논문: **"충돌 가능 영역 기반 시각 장애인 보행 충돌 위험 예측 모델"**
-
-<br/>
 
 ## 🖳 Project  
 
@@ -51,22 +41,6 @@
 - AI 기반 유해성 탐지, 자동 대체, 동화 생성 AI agent 개발
 - 단국대학교 대표
 
-### [AI-Based Mental Health Care Platform](https://github.com/andygit1022/Project-Mental)  
-- Loliness, PHQ-9, P4 예측 모델 개발
-- 시계열 데이터
-
-### [Dementia Prediction Using LLM](https://github.com/andygit1022/Mental-2025)  
-- LLaMA, GPT 기반 임상 노트 분류 파이프라인 구축
-- Hierarchical Attention and Evaluation of Context Quality
-
-### [Pregnancy Prediction for Infertility Patients](https://github.com/andygit1022/Pregnancy-AI)  
-- 임상 데이터를 활용한 난임환자 임신 성공 예측  
-
-### [AI-Based Collision Risk Prediction System](https://github.com/EYEPATH-EMBEDDED)  
-- YOLOv11 기반 시각장애인 보행 위험 예측 시스템 
-
-### [CILAB-SEMINAR](https://github.com/andygit1022/CILAB-SEMINAR)
-- Project and Paper Review
 
 <br/>
 
