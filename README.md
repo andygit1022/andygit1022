@@ -12,7 +12,7 @@
 
 ## :mortar_board: Education  
 ### [단국대학교](https://www.dankook.ac.kr/) 모바일시스템공학과 (2020.03 - 2026.02)
-### [성균관대학교](https://www.skku.edu/skku/index.do) 소프트웨어학과 (2026.03 - )
+### [성균관대학교 대학원](https://www.skku.edu/skku/index.do) 소프트웨어학과 (2026.03 - )
 
 <br/>
 
